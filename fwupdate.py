@@ -7,7 +7,7 @@ requests.packages.urllib3.disable_warnings()
 # iDRAC connection details
 idrac_ip = '192.168.1.100'  # Replace with your iDRAC IP
 username = 'root'           # Replace with your iDRAC username
-password = 'calvin@123'         # Replace with your iDRAC password
+password = 'calvin@143'         # Replace with your iDRAC password
 
 # Firmware image URL accessible by iDRAC (HTTP/HTTPS)
 firmware_image_url = 'http://example.com/firmware/M7725_FPGA_Firmware_TC61N_WN64_1.0.1_A00_02.EXE'
